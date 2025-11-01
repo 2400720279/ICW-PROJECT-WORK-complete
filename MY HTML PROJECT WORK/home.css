@@ -1,0 +1,37 @@
+body{ 
+    background-image:url(professional-microphone-and-headphones-on-stage-in-recording-studio-music-concept-recording-studio-in-the-background-with-a-microphone-ai-generated-free-photo.jpg);
+background-size: 800px;
+   
+        
+    }
+#p1{ color: red;
+}
+#p1{ font-size: big;}
+#p1{
+    font-style:normal;
+}
+#d1{ color:purple;}
+#d2{color:purple}
+#d3{
+    color:rgb(42, 43, 38) ;
+}
+
+.navbar ul{
+    list-style-type: none;
+    background-color:none;
+    padding: 0px;
+    margin: 0px;
+    
+
+}
+.navbar a{
+    color:gray;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color:purple;
+}
+
